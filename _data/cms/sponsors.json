@@ -19,10 +19,13 @@
     {
       "name": "Center for Health Policy and Inequalities Research",
       "logo": "assets/images/screenshot-2026-11-05-160113-1.png"
+    },
+    {
+      "name": "Duke Center for Child and Family Policy",
+      "logo": "assets/images/screenshot-2026-12-09-155824.png",
+      "website": "https://childandfamilypolicy.duke.edu/"
     }
   ],
-  "duke_community_description": "Support the conference as an individual or community partner and help strengthen mental health for all people worldwide.",
-  "duke_community_pdf": "assets/sponsor-docs/duke-and-community-sponsorships-1.pdf",
-  "corporate_description": "Partner with the conference and connect with researchers, practitioners, students, trainees, and community organizations across the globe.",
-  "corporate_pdf": "assets/sponsor-docs/corporate-sponsorships-1.pdf"
+  "duke_community_description": "Support the conference as an individual or community partner and help strengthen mental health for all people worldwide. Reach out to dukegmh@duke.edu for opportunities!",
+  "corporate_description": "Partner with the conference and connect with researchers, practitioners, students, trainees, and community organizations across the globe. Reach out to dukegmh@duke.edu for opportunities!"
 }
