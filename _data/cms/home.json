@@ -39,11 +39,11 @@
   "flyers": [
     {
       "title": "2027 Conference Flyer (Vertical)",
-      "file": "assets/flyers/2027-duke-gmh-conferenceportrait-2.pdf"
+      "file": "assets/flyers/gmh-conference2027-portrait-flyer.pdf"
     },
     {
       "title": "2027 Conference Flyer (Horizontal)",
-      "file": "assets/flyers/2027-duke-gmh-conferencelandscape-2.pdf"
+      "file": "assets/flyers/gmh-conference-2027-landscape-flyer.pdf"
     }
   ],
   "group_photo": "assets/images/alcoholsymposium2025-1536x1024-5.jpg",
